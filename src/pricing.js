@@ -3,7 +3,7 @@
  * Expected fix: return amount * (1 - percent / 100)
  */
 export function applyDiscount(amount, percent) {
-  return amount * percent;
+  return amount * (1 - percent / 100);
 }
 
 export function summarizeCart(items) {

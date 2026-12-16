@@ -3,7 +3,7 @@
  * Expected fix: return value.trim()
  */
 export function formatDisplayName(value) {
-  return String(value || '');
+  return String(value || '').trim();
 }
 
 export function isActive(user) {
